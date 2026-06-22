@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIID - Artificial Intelligence for Intellectual Disability Monitoring</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Library for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <!-- Using placeholder for University Logo -->
+                <img src="assets/images/logo.png" alt="UOB Logo" class="uob-logo"
+                    onerror="this.src='https://via.placeholder.com/150x50?text=UOB+Logo'">
+                <span class="logo-text">AIID Project</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#abstract">Abstract</a></li>
+                    <li><a href="#methodology">Methodology</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="#demo">Demo</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                <div class="hero-subtitle">
+                    <span class="badge">Senior Project 2025/2026</span>
+                    <span class="college-text">College of Information Technology</span>
+                </div>
+                <h1 class="hero-title">AIID – Artificial Intelligence for Intellectual Disability Monitoring</h1>
+                <p class="hero-tagline">Empowering caregivers and healthcare professionals through intelligent
+                    monitoring and coordinated care.</p>
+                <div class="hero-buttons">
+                    <a href="#demo" class="btn btn-primary"><i class="fas fa-play-circle"></i> Watch Demo</a>
+                    <a href="#abstract" class="btn btn-secondary">Explore Project</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="css-phone-mockup floating-img">
+                    <div class="phone-notch"></div>
+                    <img src="assets/images/Dashboard.jpeg" alt="AIID App Dashboard">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Abstract -->
+    <section id="abstract" class="section bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Abstract</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="abstract-content" data-aos="fade-up" data-aos-delay="100">
+                <p>Individuals with Down syndrome often require continuous monitoring, coordinated healthcare services,
+                    and timely emergency support. However, caregivers frequently face challenges managing medical
+                    records, appointments, daily activities, and communication through fragmented systems.</p>
+                <p><strong>AIID</strong> was developed as a mobile application tailored to caregivers and healthcare
+                    professionals in Bahrain. The application integrates patient profiles, medical records, activity
+                    tracking, appointment management, GPS-based safety monitoring, emergency alerts, communication
+                    tools, and an AI-powered assistant into a unified platform.</p>
+                <p>AIID aims to improve safety, coordination, and quality of care for individuals with intellectual
+                    disabilities associated with Down syndrome.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Objectives -->
+    <section id="objectives" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Objectives</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));">
+                <div class="card obj-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fas fa-search"></i></div>
+                    <h3>RO1</h3>
+                    <p style="font-weight: 600; margin-bottom: 15px; color: var(--text-main);">Explore the intellectual
+                        disability phenomena and applications.</p>
+                    <details>
+                        <summary style="cursor: pointer; color: var(--primary-color); font-weight: 500;">Read more
+                        </summary>
+                        <p style="margin-top: 10px; font-size: 0.95rem;">RO1 investigates intellectual disability
+                            concepts, existing management models, and available mobile and web applications.</p>
+                    </details>
+                </div>
+                <div class="card obj-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>RO2</h3>
+                    <p style="font-weight: 600; margin-bottom: 15px; color: var(--text-main);">Design and evaluate an
+                        intellectual disabled monitoring mobile app for children in Bahrain (AIID).</p>
+                    <details>
+                        <summary style="cursor: pointer; color: var(--primary-color); font-weight: 500;">Read more
+                        </summary>
+                        <p style="margin-top: 10px; font-size: 0.95rem;">RO2 focuses on designing, implementing, and
+                            evaluating the AIID mobile application.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Methodology -->
+    <section id="methodology" class="section bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Methodology</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Agile-based Software Development Life Cycle (SDLC)</p>
+            </div>
+
+            <!-- Horizontal Timeline / Process Diagram -->
+            <div class="timeline-container" data-aos="fade-up">
+                <div class="phase-column">
+                    <div class="phase-header phase-1">
+                        <h3>Phase 1</h3>
+                        <p>Exploration Phase</p>
+                    </div>
+                    <ul class="phase-list">
+                        <li><i class="fas fa-check-circle"></i> Identifying Problems, Opportunities and Objectives</li>
+                        <li><i class="fas fa-check-circle"></i> Determining Human Information Requirements</li>
+                        <li><i class="fas fa-check-circle"></i> Systematic Literature Review (SLR)</li>
+                        <li><i class="fas fa-check-circle"></i> Content Analysis (CA)</li>
+                        <li><i class="fas fa-check-circle"></i> Structured Interviews</li>
+                        <li><i class="fas fa-check-circle"></i> Questionnaires</li>
+                    </ul>
+                </div>
+                <div class="phase-column">
+                    <div class="phase-header phase-2">
+                        <h3>Phase 2</h3>
+                        <p>Development and Evaluation</p>
+                    </div>
+                    <ul class="phase-list">
+                        <li><i class="fas fa-check-circle"></i> Analyzing System Needs</li>
+                        <li><i class="fas fa-check-circle"></i> Designing the Recommended System</li>
+                        <li><i class="fas fa-check-circle"></i> Developing and Documenting</li>
+                        <li><i class="fas fa-check-circle"></i> Testing and Maintaining the System</li>
+                        <li><i class="fas fa-check-circle"></i> Implementing and Evaluating the System</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Architecture / Methodology Workflow -->
+            <div class="workflow-diagram" data-aos="zoom-in"
+                style="margin-top: 60px; background: #fff; padding: 40px; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg);">
+                <h3 style="text-align:center; margin-bottom: 30px; color: var(--primary-dark);">Methodology Workflow
+                </h3>
+                <div class="workflow-path">
+                    <div class="workflow-node">Exploration Phase</div>
+                    <i class="fas fa-arrow-right workflow-arrow hide-mobile"></i><i
+                        class="fas fa-arrow-down workflow-arrow show-mobile" style="display:none;"></i>
+                    <div class="workflow-node">Requirements Gathering</div>
+                    <i class="fas fa-arrow-right workflow-arrow hide-mobile"></i><i
+                        class="fas fa-arrow-down workflow-arrow show-mobile" style="display:none;"></i>
+                    <div class="workflow-node">System Analysis</div>
+                    <i class="fas fa-arrow-right workflow-arrow hide-mobile"></i><i
+                        class="fas fa-arrow-down workflow-arrow show-mobile" style="display:none;"></i>
+                    <div class="workflow-node">System Design</div>
+
+                    <div class="break-line" style="width: 100%; height: 20px;"></div>
+
+                    <div class="workflow-node highlight">AIID Development</div>
+                    <i class="fas fa-arrow-right workflow-arrow hide-mobile"></i><i
+                        class="fas fa-arrow-down workflow-arrow show-mobile" style="display:none;"></i>
+                    <div class="workflow-node">Testing</div>
+                    <i class="fas fa-arrow-right workflow-arrow hide-mobile"></i><i
+                        class="fas fa-arrow-down workflow-arrow show-mobile" style="display:none;"></i>
+                    <div class="workflow-node">Implementation</div>
+                    <i class="fas fa-arrow-right workflow-arrow hide-mobile"></i><i
+                        class="fas fa-arrow-down workflow-arrow show-mobile" style="display:none;"></i>
+                    <div class="workflow-node">Evaluation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4.5: Tools & Methods Used -->
+    <section id="tools" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Tools & Methods Used</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="50">
+                    <i class="fas fa-project-diagram tech-icon" style="color: #F08705;"></i>
+                    <span>Draw.io</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-clipboard-list tech-icon" style="color: #0175C2;"></i>
+                    <span>Questionnaires</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="150">
+                    <i class="fas fa-comments tech-icon" style="color: #3ECF8E;"></i>
+                    <span>Structured Interviews</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-book-reader tech-icon" style="color: #F24E1E;"></i>
+                    <span>SLR</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="250">
+                    <i class="fas fa-chart-pie tech-icon" style="color: #6C5CE7;"></i>
+                    <span>Content Analysis</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-tasks tech-icon" style="color: #0db9f2;"></i>
+                    <span>Nielsen's Usability Heuristics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Technologies Used -->
+    <section id="technologies" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Technologies Used</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="50">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
+                        style="width: 3rem; height: 3rem;" alt="Flutter">
+                    <span>Flutter</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-database tech-icon" style="color: #3ECF8E;"></i>
+                    <span>Supabase</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="150">
+                    <i class="fa-solid fa-code tech-icon" style="color: #0175C2;"></i>
+                    <span>Dart</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-brands fa-figma tech-icon" style="color: #F24E1E;"></i>
+                    <span>Figma</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="250">
+                    <i class="fa-brands fa-github tech-icon" style="color: #333;"></i>
+                    <span>GitHub</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-code tech-icon" style="color: #0db9f2;"></i>
+                    <span>Stitch</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="350">
+                    <i class="fa-solid fa-brain tech-icon" style="color: #0d9488;"></i>
+                    <span>AI Assistant</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-brands fa-android tech-icon" style="color: #3DDC84;"></i>
+                    <span>Android Studio</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Results -->
+    <section id="results" class="section bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Results</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">A glimpse into the AIID Mobile Application</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="css-phone-mockup gallery-phone">
+                        <div class="phone-notch"></div>
+                        <img src="assets/images/login_page.jpeg" alt="Login Screen">
+                    </div>
+                    <h4>Login Screen</h4>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="css-phone-mockup gallery-phone">
+                        <div class="phone-notch"></div>
+                        <img src="assets/images/Dashboard.jpeg" alt="Dashboard">
+                    </div>
+                    <h4>Dashboard</h4>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="css-phone-mockup gallery-phone">
+                        <div class="phone-notch"></div>
+                        <img src="assets/images/Patient_page.jpeg" alt="Patient Profile">
+                    </div>
+                    <h4>Patient Profile</h4>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="css-phone-mockup gallery-phone">
+                        <div class="phone-notch"></div>
+                        <img src="assets/images/GPS.jpeg" alt="GPS Tracking">
+                    </div>
+                    <h4>GPS Tracking</h4>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="css-phone-mockup gallery-phone">
+                        <div class="phone-notch"></div>
+                        <img src="assets/images/Notifation_page.jpeg" alt="Emergency Alerts">
+                    </div>
+                    <h4>Emergency Alerts</h4>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="css-phone-mockup gallery-phone">
+                        <div class="phone-notch"></div>
+                        <img src="assets/images/AI.jpeg" alt="AI Assistant">
+                    </div>
+                    <h4>AI Assistant</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Demo -->
+    <section id="demo" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Demo</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="demo-grid">
+                <div class="video-container" data-aos="fade-right">
+                    <h3>Elevator Pitch (English)</h3>
+                    <video controls
+                        style="width: 100%; aspect-ratio: 16/9; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); background: #000;">
+                        <source src="assets/images/english.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-container" data-aos="fade-up">
+                    <h3>Elevator Pitch (Arabic)</h3>
+                    <video controls
+                        style="width: 100%; aspect-ratio: 16/9; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); background: #000;">
+                        <source src="assets/images/arabic%20and%20english.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-container" data-aos="fade-left">
+                    <h3>Application Walkthrough</h3>
+                    <div
+                        style="aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center; background: var(--secondary-light); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                        <a href="https://youtu.be/S4T1vUoLwYU" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Watch Walkthrough
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="demo-links" data-aos="fade-up">
+
+                <div class="live-demo-btn">
+                    <a href="#" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo Link</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Conclusion & Future Work -->
+    <section id="conclusion" class="section bg-light">
+        <div class="container">
+            <div class="conclusion-grid">
+                <div class="conclusion-box" data-aos="fade-right">
+                    <div class="section-header align-left">
+                        <h2>Conclusion</h2>
+                        <div class="underline"></div>
+                    </div>
+                    <p>The AIID platform successfully bridges the gap between caregivers and healthcare professionals.
+                        By offering a unified system for tracking, emergency alerts, and AI-driven insights, AIID
+                        significantly improves the monitoring, safety, and coordination of care for individuals with
+                        Down syndrome.</p>
+                </div>
+                <div class="future-work-box" data-aos="fade-left">
+                    <div class="section-header align-left">
+                        <h2>Future Enhancements</h2>
+                        <div class="underline"></div>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Smartwatch Integration</li>
+                        <li><i class="fas fa-check-circle"></i> Voice Assistant Capabilities</li>
+                        <li><i class="fas fa-check-circle"></i> Offline Support Mode</li>
+                        <li><i class="fas fa-check-circle"></i> Integration with Bahrain Healthcare Institutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: About the Project & Team -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>About the Project</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="about-intro" data-aos="fade-up">
+                <p>This project is a Final Year Senior Project completed during Semester 1 of the Academic Year
+                    2025/2026 at the College of Information Technology – University of Bahrain.</p>
+            </div>
+
+            <div class="team-section" data-aos="fade-up" data-aos-delay="100">
+                <h3>Project Team</h3>
+                <div class="table-responsive">
+                    <table class="modern-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Major</th>
+                                <th>Email</th>
+                                <th>Links</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Amir mohamed alsharabi</td>
+                                <td>Information systems</td>
+                                <td>amiralsharabi2@gmail.com</td>
+                                <td class="social-links-td">
+                                    <a href="https://www.linkedin.com/in/amir-alsharabi-00471137a"
+                                        class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                                    <a href="https://github.com/amirAlsharabi" class="social-link github"><i
+                                            class="fab fa-github"></i></a>
+                                    <a href="https://go.fliplink.me/view/22D57BBF-D08D-4832-9AF5-E263F1010E87"
+                                        class="social-link cv"><i class="fas fa-file-pdf"></i> C.V</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Faisal Albuerki</td>
+                                <td>Information Systems</td>
+                                <td>faisalbuerki9@gmail.com</td>
+                                <td class="social-links-td">
+                                    <a href="https://www.linkedin.com/in/faisal-albuerki-2a7a7a234?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                                        class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                                    <a href="https://go.fliplink.me/view/2E1CEB5A-A80A-4502-BAAA-19973B53984B"
+                                        class="social-link cv"><i class="fas fa-file-pdf"></i> C.V</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Faisal Ayyadh Alweet</td>
+                                <td>Information Systems</td>
+                                <td>Faisal.al.sagry@gmail.com</td>
+                                <td class="social-links-td">
+                                    <a href="https://www.linkedin.com/in/faisal-alsagry-3132223a9"
+                                        class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                                    <a href="https://go.fliplink.me/view/97D6D2ED-59FD-4996-B267-E3824B1BA618"
+                                        class="social-link cv"><i class="fas fa-file-pdf"></i> C.V</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="supervisor-section" data-aos="fade-up" data-aos-delay="200">
+                <h3>Supervisor Information</h3>
+                <div class="supervisor-card">
+                    <img src="assets/images/supervisor.png" alt="Dr. Ehab Adwan"
+                        style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-light); box-shadow: var(--shadow-md);">
+                    <div class="sup-details">
+                        <h4>Dr. Ehab Adwan</h4>
+                        <p class="sup-rank">Associate Professor, Ph.D. at University of Bahrain (UOB)</p>
+                        <p class="sup-email"><i class="fas fa-envelope"></i> eadwan@uob.edu.bh </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 AIID Project. University of Bahrain - College of Information Technology.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
